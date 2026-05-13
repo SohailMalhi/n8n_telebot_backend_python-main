@@ -1,0 +1,16 @@
+pyproject.toml
+agent/__init__.py
+agent/agent.py
+agent/db.py
+agent/server.py
+assistant.egg-info/PKG-INFO
+assistant.egg-info/SOURCES.txt
+assistant.egg-info/dependency_links.txt
+assistant.egg-info/top_level.txt
+helpers/config.py
+helpers/interface.py
+helpers/internet_client.py
+helpers/models.py
+telegrambot/handle_photo.py
+telegrambot/handle_voice.py
+telegrambot/handlers.py
